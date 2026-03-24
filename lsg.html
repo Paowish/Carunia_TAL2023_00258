@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NEUST CICT Local Student Government - Meet your student leaders, learn about LSG vision and mission, and get involved in student governance.">
+    <meta name="author" content="CICT Student Portal">
+    <link rel="icon" type="image/png" href="assets/images/NEUSTLogo/NEUSTLogo.png">
+    <title>CICT | LSG</title>
+    
+    <!-- External Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Reading Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="reading-progress"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <div class="logo-wrapper">
+                    <img src="assets/images/NEUSTLogo/NEUSTLogo.png" loading="lazy" width="40" height="40" class="me-2" alt="CICT Logo">
+                </div>
+                <span class="fw-bold brand-text">CICT<span class="text-accent"> Portal</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About CICT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="organizations.html">Organizations</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="lsg.html">LSG</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+
+                <!-- Dark Mode Toggle Switch -->
+                <div class="theme-switch-wrapper">
+                    <label class="theme-switch" for="themeToggle">
+                        <input type="checkbox" id="themeToggle">
+                        <span class="slider round">
+                            <i class="fas fa-sun"></i>
+                            <i class="fas fa-moon"></i>
+                        </span>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header-modern py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+                    <span class="header-subtitle">Student Leadership</span>
+                    <h1 class="header-title display-4 fw-bold">Local Student Government</h1>
+                    <p class="header-description lead">NEUST CICT - LSG</p>
+                    <div class="header-divider"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        
+        <!-- About LSG Section -->
+        <section class="about-lsg-section py-5">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="about-lsg-card" data-aos="fade-up">
+                            <div class="about-lsg-icon">
+                                <i class="fas fa-landmark"></i>
+                            </div>
+                            <h2 class="about-lsg-title">About LSG</h2>
+                            <p class="about-lsg-text">The Local Student Government (LSG) of CICT serves as the bridge between students and the college administration. Committed to the NEUST core values of <strong>Unity, Excellence, and Transparency</strong>, the LSG works to represent student interests and foster a vibrant campus community.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LSG Group Picture Collage Section -->
+        <section class="lsg-group-section py-5">
+            <div class="container">
+                <div class="section-header text-center mb-5" data-aos="fade-up">
+                    <span class="section-subtitle">Memories & Moments</span>
+                    <h2 class="section-title">LSG Family Collage</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="row g-4 justify-content-center">
+                    <!-- Formal Photo -->
+                    <div class="col-md-6" data-aos="zoom-in" data-aos-delay="50">
+                        <div class="collage-card">
+                            <div class="collage-image-wrapper">
+                                <img src="assets/images/LSGProfilePicture/LSGGroupPicture.jpg" loading="lazy" alt="CICT LSG Formal Photo" class="collage-img">
+                                <div class="collage-overlay">
+                                    <p class="collage-caption">United in Service and Excellence</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Wacky/Casual Photo -->
+                    <div class="col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="collage-card">
+                            <div class="collage-image-wrapper">
+                                <img src="assets/images/LSGProfilePicture/LSGGroupPictureWacky.jpg" loading="lazy" alt="CICT LSG Wacky Photo" class="collage-img">
+                                <div class="collage-overlay">
+                                    <p class="collage-caption">Friendship & Camaraderie</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="row mt-4">
+                    <div class="col-12 text-center" data-aos="fade-up">
+                        <p class="collage-description">
+                            <i class="fas fa-heart me-2"></i>
+                            From formal gatherings to light-hearted moments, the LSG family stands united.
+                            <i class="fas fa-heart ms-2"></i>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vision and Mission Section -->
+        <section class="vision-mission-lsg py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-md-6" data-aos="fade-right">
+                        <div class="lsg-vision-card">
+                            <i class="fas fa-eye"></i>
+                            <h3>Vision</h3>
+                            <p>A united and empowered CICT student body, actively participating in shaping their academic and social environment.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6" data-aos="fade-left">
+                        <div class="lsg-mission-card">
+                            <i class="fas fa-bullseye"></i>
+                            <h3>Mission</h3>
+                            <p>To serve with integrity, lead with passion, and create opportunities for holistic student development.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filter and Search Section -->
+        <section class="filter-search-section py-3">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="filter-search-wrapper" data-aos="fade-up">
+                            <div class="row g-3 align-items-center">
+                                <div class="col-md-4">
+                                    <div class="filter-group">
+                                        <label class="filter-label"><i class="fas fa-filter me-1"></i> Filter by Department</label>
+                                        <select id="departmentFilter" class="form-select filter-select">
+                                            <option value="all">All Departments</option>
+                                            <option value="executive">Executive Department</option>
+                                            <option value="legislative">Legislative Department</option>
+                                            <option value="judiciary">Judiciary Department</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-5">
+                                    <div class="search-group">
+                                        <label class="filter-label"><i class="fas fa-search me-1"></i> Search Officer</label>
+                                        <div class="input-group">
+                                            <input type="text" id="searchOfficer" class="form-control search-input" placeholder="Search by name or position...">
+                                            <button class="btn btn-search" id="clearSearch" type="button">
+                                                <i class="fas fa-times"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="result-count" id="resultCount">
+                                        <i class="fas fa-users me-1"></i> <span id="officerCount">11</span> Officers
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Organizational Chart Section -->
+        <section class="officers-section py-4">
+            <div class="container">
+                <div class="section-header text-center mb-4" data-aos="fade-up">
+                    <span class="section-subtitle">Student Leadership</span>
+                    <h2 class="section-title">LSG Organizational Structure</h2>
+                    <p class="section-description">Academic Year 2025-2026</p>
+                    <div class="section-divider"></div>
+                </div>
+
+                <!-- Officers Grid with Department Data Attributes -->
+                <div class="row g-4" id="officersGrid">
+                    
+                    <!-- Executive Level - Governor -->
+                    <div class="col-md-6 col-lg-4 officer-item" data-department="executive" data-name="Mack Andrei Pineda" data-position="Governor">
+                        <div class="officer-card executive-card">
+                            <div class="officer-avatar">
+                                <img src="assets/images/LSGProfilePicture/LSGGovernor.jpg" loading="lazy" alt="Governor Mack Andrei Pineda" class="officer-img">
+                            </div>
+                            <h4 class="officer-name">Mack Andrei Pineda</h4>
+                            <p class="officer-position">Governor</p>
+                            <p class="officer-course"><i class="fas fa-graduation-cap me-1"></i> BS Information Technology</p>
+                            <p class="officer-year"><i class="fas fa-calendar-alt me-1"></i> 3rd Year</p>
+                            <div class="officer-social">
+                                <a href="https://www.facebook.com/mack.pineda.946" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Vice Governor -->
+                    <div class="col-md-6 col-lg-4 officer-item" data-department="executive" data-name="Janella Eunice Enrile" data-position="Vice Governor">
+                        <div class="officer-card">
+                            <div class="officer-avatar">
+                                <img src="assets/images/LSGProfilePicture/LSGViceGovernor.jpg" loading="lazy" alt="Janella Eunice Enrile" class="officer-img">
+                            </div>
+                            <h4 class="officer-name">Janella Eunice Enrile</h4>
+                            <p class="officer-position">Vice Governor</p>
+                            <p class="officer-course"><i class="fas fa-graduation-cap me-1"></i> BS Information Technology</p>
+                            <p class="officer-year"><i class="fas fa-calendar-alt me-1"></i> 3rd Year</p>
+                            <div class="officer-social">
+                                <a href="https://www.facebook.com/jaaaneeellaaa" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Legislative Representatives -->
+                    <div class="col-md-6 col-lg-4 officer-item" data-department="legislative" data-name="Mark Jefferson Antonio" data-position="Legislative Representative">
+                        <div class="officer-card">
+                            <div class="officer-avatar">
+                                <img src="assets/images/LSGProfilePicture/LSGLegislativeRepresentative_Antonio.jpg" loading="lazy" alt="Mark Jefferson Antonio" class="officer-img">
+                            </div>
+                            <h4 class="officer-name">Mark Jefferson Antonio</h4>
+                            <p class="officer-position">Legislative Representative</p>
+                            <p class="officer-course"><i class="fas fa-graduation-cap me-1"></i> BS Information Technology</p>
+                            <p class="officer-year"><i class="fas fa-calendar-alt me-1"></i> 3rd Year</p>
+                            <div class="officer-social">
+                                <a href="https://www.facebook.com/mark.jefferson.antonio29" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 officer-item" data-department="legislative" data-name="Ram Angel Cruz" data-position="Legislative Representative">
+                        <div class="officer-card">
+                            <div class="officer-avatar">
+                                <img src="assets/images/LSGProfilePicture/LSGLegislativeRepresentative_Cruz.jpg" loading="lazy" alt="Ram Angel Cruz" class="officer-img">
+                            </div>
+                            <h4 class="officer-name">Ram Angel Cruz</h4>
+                            <p class="officer-position">Legislative Representative</p>
+                            <p class="officer-course"><i class="fas fa-graduation-cap me-1"></i> BS Information Technology</p>
+                            <p class="officer-year"><i class="fas fa-calendar-alt me-1"></i> 3rd Year</p>
+                            <div class="officer-social">
+                                <a href="https://www.facebook.com/cruzram.25" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 officer-item" data-department="legislative" data-name="Shermie Sta. Ana" data-position="Legislative Representative">
+                        <div class="officer-card">
+                            <div class="officer-avatar">
+                                <img src="assets/images/LSGProfilePicture/LSGLegislativeRepresentative_StaAna.jpg" loading="lazy" alt="Shermie Sta. Ana" class="officer-img">
+                            </div>
+                            <h4 class="officer-name">Shermie Sta. Ana</h4>
+                            <p class="officer-position">Legislative Representative</p>
+                            <p class="officer-course"><i class="fas fa-graduation-cap me-1"></i> BS Information Technology</p>
+                            <p class="officer-year"><i class="fas fa-calendar-alt me-1"></i> 3rd Year</p>
+                            <div class="officer-social">
+                                <a href="https://www.facebook.com/shermiesalvaleon.staana" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Executive Officers -->
+                    <div class="col-md-6 col-lg-4 officer-item" data-department="executive" data-name="Alecz Francois Reyes" data-position="Secretary">
+                        <div class="officer-card">
+                            <div class="officer-avatar">
+                                <img src="assets/images/LSGProfilePicture/LSGSecretary.jpg" loading="lazy" alt="Alecz Francois Reyes" class="officer-img">
+                            </div>
+                            <h4 class="officer-name">Alecz Francois Reyes</h4>
+                            <p class="officer-position">Secretary</p>
+                            <p class="officer-course"><i class="fas fa-graduation-cap me-1"></i> BS Information Technology</p>
+                            <p class="officer-year"><i class="fas fa-calendar-alt me-1"></i> 3rd Year</p>
+                            <div class="officer-social">
+                                <a href="https://www.facebook.com/afvreyes" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 officer-item" data-department="executive" data-name="Yumi Austria" data-position="Treasurer">
+                        <div class="officer-card">
+                            <div class="officer-avatar">
+                                <img src="assets/images/LSGProfilePicture/LSGTreasurer.jpg" loading="lazy" alt="Yumi Austria" class="officer-img">
+                            </div>
+                            <h4 class="officer-name">Yumi Austria</h4>
+                            <p class="officer-position">Treasurer</p>
+                            <p class="officer-course"><i class="fas fa-graduation-cap me-1"></i> BS Information Technology</p>
+                            <p class="officer-year"><i class="fas fa-calendar-alt me-1"></i> 3rd Year</p>
+                            <div class="officer-social">
+                                <a href="https://www.facebook.com/yumi.austria.1" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 officer-item" data-department="executive" data-name="Juvelle Reyes" data-position="Auditor">
+                        <div class="officer-card">
+                            <div class="officer-avatar">
+                                <img src="assets/images/LSGProfilePicture/LSGAuditor.jpg" loading="lazy" alt="Juvelle Reyes" class="officer-img">
+                            </div>
+                            <h4 class="officer-name">Juvelle Reyes</h4>
+                            <p class="officer-position">Auditor</p>
+                            <p class="officer-course"><i class="fas fa-graduation-cap me-1"></i> BS Information Technology</p>
+                            <p class="officer-year"><i class="fas fa-calendar-alt me-1"></i> 3rd Year</p>
+                            <div class="officer-social">
+                                <a href="https://www.facebook.com/reyes.jay17" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 officer-item" data-department="executive" data-name="Chloe Mae Manalaysay" data-position="Business Manager">
+                        <div class="officer-card">
+                            <div class="officer-avatar">
+                                <img src="assets/images/LSGProfilePicture/LSGBusinessManager.jpg" loading="lazy" alt="Chloe Mae Manalaysay" class="officer-img">
+                            </div>
+                            <h4 class="officer-name">Chloe Mae Manalaysay</h4>
+                            <p class="officer-position">Business Manager</p>
+                            <p class="officer-course"><i class="fas fa-graduation-cap me-1"></i> BS Information Technology</p>
+                            <p class="officer-year"><i class="fas fa-calendar-alt me-1"></i> 3rd Year</p>
+                            <div class="officer-social">
+                                <a href="https://www.facebook.com/chloemae.manalaysay" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 officer-item" data-department="executive" data-name="Ian Fajardo" data-position="Public Information Officer">
+                        <div class="officer-card">
+                            <div class="officer-avatar">
+                                <img src="assets/images/LSGProfilePicture/LSGPublicInformationOfficer.jpg" loading="lazy" alt="Ian Fajardo" class="officer-img">
+                            </div>
+                            <h4 class="officer-name">Ian Fajardo</h4>
+                            <p class="officer-position">Public Information Officer</p>
+                            <p class="officer-course"><i class="fas fa-graduation-cap me-1"></i> BS Information Technology</p>
+                            <p class="officer-year"><i class="fas fa-calendar-alt me-1"></i> 3rd Year</p>
+                            <div class="officer-social">
+                                <a href="https://www.facebook.com/ian.fajardo.50552" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Judiciary Representative -->
+                    <div class="col-md-6 col-lg-4 officer-item" data-department="judiciary" data-name="Lee Ross Gonzales" data-position="Judicial Representative">
+                        <div class="officer-card">
+                            <div class="officer-avatar">
+                                <img src="assets/images/LSGProfilePicture/LSGJudicialRepresentative.jpg" loading="lazy" alt="Lee Ross Gonzales" class="officer-img">
+                            </div>
+                            <h4 class="officer-name">Lee Ross Gonzales</h4>
+                            <p class="officer-position">Judicial Representative</p>
+                            <p class="officer-course"><i class="fas fa-graduation-cap me-1"></i> BS Information Technology</p>
+                            <p class="officer-year"><i class="fas fa-calendar-alt me-1"></i> 3rd Year</p>
+                            <div class="officer-social">
+                                <a href="https://www.facebook.com/leerossapan" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- No Results Message -->
+                <div class="row mt-4" id="noResults">
+                    <div class="col-12 text-center">
+                        <div class="no-results-card">
+                            <i class="fas fa-user-slash fa-3x mb-3"></i>
+                            <h4>No officers found</h4>
+                            <p>Try adjusting your search or filter criteria</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <h5 class="footer-title">CICT Portal</h5>
+                        <p class="footer-text">College of Information and Communications Technology<br>Nueva Ecija University of Science and Technology</p>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <h5 class="footer-title">Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About CICT</a></li>
+                            <li><a href="organizations.html">Organizations</a></li>
+                            <li><a href="lsg.html">Student Government</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <h5 class="footer-title">Connect With Us</h5>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/CICTLocalStudentGovernment" class="social-link" data-tooltip="Facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook Page">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start">
+                        <p class="mb-0">&copy; <span class="current-year">2026</span> CICT Student Portal. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <p class="mb-0">CICT Student Portal | Techno Day 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

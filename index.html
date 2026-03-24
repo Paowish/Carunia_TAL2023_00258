@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CICT Student Portal - Official website for College of Information and Communications Technology students at NEUST">
+    <meta name="author" content="CICT Student Portal">
+    <link rel="icon" type="image/png" href="assets/images/NEUSTLogo/NEUSTLogo.png">
+    <title>CICT Student Portal | Home</title>
+    
+    <!-- External Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Reading Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="reading-progress"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <div class="logo-wrapper">
+                    <img src="assets/images/NEUSTLogo/NEUSTLogo.png" loading="lazy" width="40" height="40" class="me-2" alt="CICT Logo">
+                </div>
+                <span class="fw-bold brand-text">CICT<span class="text-accent"> Portal</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About CICT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="organizations.html">Organizations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lsg.html">LSG</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>                  
+                </ul>
+                
+                <!-- Dark Mode Toggle Switch -->
+                <div class="theme-switch-wrapper">
+                    <label class="theme-switch" for="themeToggle">
+                        <input type="checkbox" id="themeToggle">
+                        <span class="slider round">
+                            <i class="fas fa-sun"></i>
+                            <i class="fas fa-moon"></i>
+                        </span>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="hero-particles"></div>
+        <div class="container">
+            <div class="row min-vh-100 align-items-center">
+                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+                    <div class="hero-badge mb-4">
+                        <span class="badge-glow fs-3 text-white">Welcome to</span>
+                    </div>
+                    <h1 class="display-1 fw-bold hero-title mb-4">
+                        CICT <span class="text-gradient">Student</span> Portal
+                    </h1>
+                    <p class="hero-subtitle lead mb-4 text-white fs-3">Nueva Ecija University of Science and Technology</p>
+                    <p class="hero-text mb-5 text-white fs-5">College of Information and Communications Technology</p>
+                    <div class="hero-cta d-flex gap-3 justify-content-center">
+                        <a href="about.html" class="btn btn-primary btn-lg btn-glow">
+                            <span>Explore CICT</span>
+                            <i class="fas fa-arrow-right ms-2"></i>
+                        </a>
+                        <a href="organizations.html" class="btn btn-outline-light btn-lg">
+                            <span>View Organizations</span>
+                            <i class="fas fa-users ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <!-- Upcoming Events Section - NEW FEATURE -->
+        <section class="events-section py-5">
+            <div class="container">
+                <div class="section-header text-center mb-5" data-aos="fade-up">
+                    <span class="section-subtitle">Don't Miss Out</span>
+                    <h2 class="section-title">Upcoming Events</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="50">
+                        <div class="event-card">
+                            <div class="event-date">
+                                <span class="event-day">25</span>
+                                <span class="event-month">MAR</span>
+                            </div>
+                            <div class="event-info">
+                                <h4>TECHNO DAY 2026</h4>
+                                <p><i class="fas fa-map-marker-alt"></i> CICT Building, NEUST</p>
+                                <p><i class="fas fa-clock"></i> 8:00 AM - 5:00 PM</p>
+                                <a href="https://www.facebook.com/share/p/1Ah7kvN3NK/" target="_blank" class="event-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="event-card">
+                            <div class="event-date">
+                                <span class="event-day">28</span>
+                                <span class="event-month">MAR</span>
+                            </div>
+                            <div class="event-info">
+                                <h4>Web Development Workshop</h4>
+                                <p><i class="fas fa-map-marker-alt"></i> Computer Lab 3</p>
+                                <p><i class="fas fa-clock"></i> 1:00 PM - 4:00 PM</p>
+                                <a href="https://www.facebook.com/share/p/1Av9WgvPst/" target="_blank" class="event-link">Register Now <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="150">
+                        <div class="event-card">
+                            <div class="event-date">
+                                <span class="event-day">5</span>
+                                <span class="event-month">APR</span>
+                            </div>
+                            <div class="event-info">
+                                <h4>Hackathon 2026</h4>
+                                <p><i class="fas fa-map-marker-alt"></i> Innovation Hub</p>
+                                <p><i class="fas fa-clock"></i> 9:00 AM - 6:00 PM</p>
+                                <a href="https://www.facebook.com/share/p/1HjMD8hohq/" target="_blank" class="event-link">Join Now <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Announcements Section -->
+        <section class="announcements-section py-5">
+            <div class="container">
+                <div class="section-header text-center mb-5" data-aos="fade-up">
+                    <span class="section-subtitle">Latest Updates</span>
+                    <h2 class="section-title">Announcements</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="row g-4" id="announcements-container">
+                    <!-- Announcement 1 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="150">
+                        <div class="announcement-card">
+                            <div class="card-badge bg-info">March 12, 2026</div>
+                            <h5 class="card-title">The PIXEL News Updates</h5>
+                            <p class="card-text">NEUST held a "Power of Data" summit on AI and Data Science.</p>
+                            <a href="https://www.facebook.com/share/p/18cU3ks3i3/" class="card-link" target="_blank" rel="noopener noreferrer">Read more <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Announcement 2 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="announcement-card">
+                            <div class="card-badge bg-success">March 15, 2026</div>
+                            <h5 class="card-title">TECHNO-DAY 2026 | NEW DATE</h5>
+                            <p class="card-text">Techno-Day 2026 will now take place on March 25 (Wednesday).</p>
+                            <a href="https://www.facebook.com/share/p/14Xwisr5H5N/" class="card-link" target="_blank" rel="noopener noreferrer">Read more <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    
+                    <!-- Announcement 3 -->
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="50">
+                        <div class="announcement-card">
+                            <div class="card-badge bg-primary">March 18, 2026</div>
+                            <h5 class="card-title">TECHNO DAY 2026 Registration</h5>
+                            <p class="card-text">Web development competition registration now open for all CICT students. Deadline: March 24.</p>
+                            <a href="https://www.facebook.com/61566356656786/posts/122202366458545221/?mibextid=rS40aB7S9Ucbxw6v" class="card-link" target="_blank" rel="noopener noreferrer">Read more <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- View All Announcements Button -->
+                <div class="text-center mt-4" data-aos="fade-up">
+                    <a href="https://www.facebook.com/theblazeneust" target="_blank" class="btn btn-outline-gold">View All Announcements <i class="fas fa-arrow-right ms-2"></i></a>
+                </div>
+                
+                <!-- Empty State (Hidden by default) -->
+                <div class="empty-state d-none" id="empty-announcements">
+                    <i class="fas fa-bell-slash"></i>
+                    <h5>No announcements yet</h5>
+                    <p>Check back later for updates</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Sections -->
+        <section class="features-section py-5">
+            <div class="container">
+                <div class="section-header text-center mb-5" data-aos="fade-up">
+                    <span class="section-subtitle">Explore</span>
+                    <h2 class="section-title">CICT Highlights</h2>
+                    <div class="section-divider"></div>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="50">
+                        <div class="feature-card">
+                            <div class="feature-icon bg-primary-soft">
+                                <i class="fas fa-info-circle text-primary"></i>
+                            </div>
+                            <h4>About CICT</h4>
+                            <p>Learn about our college's history, vision, mission, and core values.</p>
+                            <a href="about.html" class="feature-link">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="feature-card">
+                            <div class="feature-icon bg-success-soft">
+                                <i class="fas fa-users text-success"></i>
+                            </div>
+                            <h4>Organizations</h4>
+                            <p>Discover our 10 student organizations and find your community.</p>
+                            <a href="organizations.html" class="feature-link">View Orgs <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-md-4" data-aos="fade-up" data-aos-delay="150">
+                        <div class="feature-card">
+                            <div class="feature-icon bg-warning-soft">
+                                <i class="fas fa-landmark text-warning"></i>
+                            </div>
+                            <h4>Student Government</h4>
+                            <p>Meet your LSG officers and learn about their initiatives.</p>
+                            <a href="lsg.html" class="feature-link">Meet LSG <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Links Section -->
+        <section class="quick-links-section py-5">
+            <div class="container">
+                <div class="quick-links-grid">
+                    <a href="https://www.facebook.com/share/p/14Ud9UMRaAq/" class="quick-link-item" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Academic Calendar</span>
+                    </a>
+                    <a href="http://58.69.126.78:8000/" class="quick-link-item" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-book-open"></i>
+                        <span>Student Portal</span>
+                    </a>
+                    <a href="https://neust.edu.ph/downloadable-forms/?utm_source" class="quick-link-item" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-file-pdf"></i>
+                        <span>Forms</span>
+                    </a>
+                    <a href="https://neust.edu.ph/student-portal-faqs/?utm_source" class="quick-link-item" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-question-circle"></i>
+                        <span>FAQ</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <h5 class="footer-title">CICT Portal</h5>
+                        <p class="footer-text">College of Information and Communications Technology<br>Nueva Ecija University of Science and Technology</p>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <h5 class="footer-title">Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="about.html">About CICT</a></li>
+                            <li><a href="organizations.html">Organizations</a></li>
+                            <li><a href="lsg.html">Local Student Government</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <h5 class="footer-title">Connect With Us</h5>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/CICTLocalStudentGovernment" class="social-link" data-tooltip="Facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start">
+                        <p class="mb-0">&copy; <span class="current-year">2026</span> CICT Student Portal. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <p class="mb-0">CICT Student Portal | Techno Day 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CICT Student Organizations - Discover and join the vibrant student organizations at the College of Information and Communications Technology, NEUST.">
+    <meta name="author" content="CICT Student Portal">
+    <link rel="icon" type="image/png" href="assets/images/NEUSTLogo/NEUSTLogo.png">
+    <title>CICT | Organizations</title>
+    
+    <!-- External Stylesheets -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Reading Progress Bar -->
+    <div class="progress-container">
+        <div class="progress-bar" id="reading-progress"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <div class="logo-wrapper">
+                    <img src="assets/images/NEUSTLogo/NEUSTLogo.png" width="40" height="40" class="me-2" alt="CICT Logo">
+                </div>
+                <span class="fw-bold brand-text">CICT<span class="text-accent"> Portal</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About CICT</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="organizations.html">Organizations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lsg.html">LSG</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+
+                <!-- Dark Mode Toggle Switch -->
+                <div class="theme-switch-wrapper">
+                    <label class="theme-switch" for="themeToggle">
+                        <input type="checkbox" id="themeToggle">
+                        <span class="slider round">
+                            <i class="fas fa-sun"></i>
+                            <i class="fas fa-moon"></i>
+                        </span>
+                    </label>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header-modern py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+                    <span class="header-subtitle">Get Involved</span>
+                    <h1 class="header-title display-4 fw-bold">Student Organizations</h1>
+                    <p class="header-description lead">Discover and join CICT's vibrant student organizations</p>
+                    <div class="header-divider"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        
+        <!-- Organizations Grid Section -->
+        <section class="organizations-section py-5">
+            <div class="container">
+                
+                <!-- Filter Tabs for Organization Categories -->
+                <div class="filter-tabs text-center mb-5" data-aos="fade-up">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="gov">Government</button>
+                    <button class="filter-btn" data-filter="publication">Publication</button>
+                    <button class="filter-btn" data-filter="academic">Academic</button>
+                    <button class="filter-btn" data-filter="specialization">Specialization</button>
+                    <button class="filter-btn" data-filter="competitive">Competitive</button>
+                    <button class="filter-btn" data-filter="arts">Arts</button>
+                </div>
+
+                <!-- Organizations Grid -->
+                <div class="row g-4" id="organizations-grid">
+                    
+                    <!-- Local Student Government -->
+                    <div class="col-md-6 col-lg-4 organization-item" data-category="gov" data-aos="fade-up" data-aos-delay="50">
+                        <div class="org-card">
+                            <div class="org-card-inner text-center">
+                                <div class="org-icon-wrapper">
+                                    <img src="assets/images/CICTOrganization/OrgCICTLsg.jpg" loading="lazy" width="80" height="80" alt="LSG Logo">
+                                </div>
+                                <h4 class="org-title">NEUST CICT Local Student Government</h4>
+                                <p class="org-description">The official student government representing the interests of all CICT students. Leads initiatives, advocates for student welfare, and bridges communication between students and administration.</p>
+                                <div class="org-footer">
+                                    <span class="org-badge bg-primary">Student Government</span>
+                                    <a href="https://www.facebook.com/CICTLocalStudentGovernment" class="org-social-link" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook Page">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- The PIXEL - Student Publication -->
+                    <div class="col-md-6 col-lg-4 organization-item" data-category="publication" data-aos="fade-up" data-aos-delay="75">
+                        <div class="org-card">
+                            <div class="org-card-inner text-center">
+                                <div class="org-icon-wrapper">
+                                    <img src="assets/images/CICTOrganization/OrgThePixel.jpg" loading="lazy" width="80" height="80" alt="The PIXEL Logo">
+                                </div>
+                                <h4 class="org-title">The PIXEL</h4>
+                                <p class="org-description">The official student publication of CICT. Committed to upholding journalistic integrity, The PIXEL showcases student writings, news updates, creative works, and serves as the voice of the CICT community.</p>
+                                <div class="org-footer">
+                                    <span class="org-badge bg-danger">Publication</span>
+                                    <a href="https://www.facebook.com/thepixelofficial" class="org-social-link" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook Page">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Student Society in IT Education -->
+                    <div class="col-md-6 col-lg-4 organization-item" data-category="academic" data-aos="fade-up" data-aos-delay="100">
+                        <div class="org-card">
+                            <div class="org-card-inner text-center">
+                                <div class="org-icon-wrapper">
+                                    <img src="assets/images/CICTOrganization/OrgStudentSociety.jpg" loading="lazy" width="80" height="80" alt="SSITE Logo">
+                                </div>
+                                <h4 class="org-title">Student Society in IT Education</h4>
+                                <p class="org-description">NEUST Chapter. A premier academic organization dedicated to promoting IT education, fostering camaraderie among IT students, and organizing technical workshops, seminars, and networking events.</p>
+                                <div class="org-footer">
+                                    <span class="org-badge bg-success">Academic</span>
+                                    <a href="https://www.facebook.com/ItsSSITE" class="org-social-link" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook Page">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Network Organization -->
+                    <div class="col-md-6 col-lg-4 organization-item" data-category="specialization" data-aos="fade-up" data-aos-delay="125">
+                        <div class="org-card">
+                            <div class="org-card-inner text-center">
+                                <div class="org-icon-wrapper">
+                                    <i class="fas fa-network-wired"></i>
+                                </div>
+                                <h4 class="org-title">Network Organization</h4>
+                                <p class="org-description">Specialization organization for networking enthusiasts. Provides hands-on training in Cisco technologies, routing protocols, network security, and infrastructure management. Prepares students for industry certifications.</p>
+                                <div class="org-footer">
+                                    <span class="org-badge bg-info">Specialization</span>
+                                    <a href="https://www.facebook.com/networkorgcict" class="org-social-link" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook Page">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Database Organization -->
+                    <div class="col-md-6 col-lg-4 organization-item" data-category="specialization" data-aos="fade-up" data-aos-delay="150">
+                        <div class="org-card">
+                            <div class="org-card-inner text-center">
+                                <div class="org-icon-wrapper">
+                                    <img src="assets/images/CICTOrganization/OrgDataGeek.jpg" loading="lazy" width="80" height="80" alt="Database Organization Logo">
+                                </div>
+                                <h4 class="org-title">Database Organization</h4>
+                                <p class="org-description">Specialization organization focused on data management. Explores SQL, NoSQL databases, data modeling, database administration, and prepares students for data-driven careers in the digital age.</p>
+                                <div class="org-footer">
+                                    <span class="org-badge bg-warning">Specialization</span>
+                                    <a href="https://www.facebook.com/profile.php?id=100095673936353" class="org-social-link" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook Page">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web Organization -->
+                    <div class="col-md-6 col-lg-4 organization-item" data-category="specialization" data-aos="fade-up" data-aos-delay="175">
+                        <div class="org-card">
+                            <div class="org-card-inner text-center">
+                                <div class="org-icon-wrapper">
+                                    <img src="assets/images/CICTOrganization/OrgWebTech.jpg" loading="lazy" width="80" height="80" alt="Web Organization Logo">
+                                </div>
+                                <h4 class="org-title">Web Organization</h4>
+                                <p class="org-description">Specialization organization for web development enthusiasts. Covers frontend and backend technologies, modern frameworks, UI/UX principles, and industry best practices for building modern web applications.</p>
+                                <div class="org-footer">
+                                    <span class="org-badge bg-secondary">Specialization</span>
+                                    <a href="https://www.facebook.com/profile.php?id=61550046963585" class="org-social-link" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook Page">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Data Science Organization -->
+                    <div class="col-md-6 col-lg-4 organization-item" data-category="specialization" data-aos="fade-up" data-aos-delay="200">
+                        <div class="org-card">
+                            <div class="org-card-inner text-center">
+                                <div class="org-icon-wrapper data-science-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <h4 class="org-title">Data Science Organization</h4>
+                                <p class="org-description">Specialization organization dedicated to data science and analytics. Explores machine learning, artificial intelligence, big data technologies, and data visualization. Prepares students for the data-driven future.</p>
+                                <div class="org-footer">
+                                    <span class="org-badge data-science-badge">Specialization</span>
+                                    <a href="https://www.facebook.com/datascienceorgcict" class="org-social-link" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook Page">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Code Wizards Society -->
+                    <div class="col-md-6 col-lg-4 organization-item" data-category="competitive" data-aos="fade-up" data-aos-delay="225">
+                        <div class="org-card">
+                            <div class="org-card-inner text-center">
+                                <div class="org-icon-wrapper">
+                                    <i class="fas fa-magic"></i>
+                                </div>
+                                <h4 class="org-title">The Code Wizards Society of NEUST</h4>
+                                <p class="org-description">Competitive programming organization that hones algorithmic thinking and problem-solving skills. Participates in hackathons, coding competitions, and prepares members for national and international programming contests.</p>
+                                <div class="org-footer">
+                                    <span class="org-badge bg-primary">Competitive</span>
+                                    <a href="https://www.facebook.com/codewizardsneust" class="org-social-link" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook Page">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tech Art Society -->
+                    <div class="col-md-6 col-lg-4 organization-item" data-category="arts" data-aos="fade-up" data-aos-delay="250">
+                        <div class="org-card">
+                            <div class="org-card-inner text-center">
+                                <div class="org-icon-wrapper">
+                                    <img src="assets/images/CICTOrganization/OrgTechArtSociety.jpg" loading="lazy" width="80" height="80" alt="Tech Art Society Logo">
+                                </div>
+                                <h4 class="org-title">CICT - Tech Art Society</h4>
+                                <p class="org-description">Where technology meets creativity. Focuses on digital art, UI/UX design, graphic design, and creative technology. Organizes design workshops, art exhibits, and creative hackathons.</p>
+                                <div class="org-footer">
+                                    <span class="org-badge bg-danger">Arts</span>
+                                    <a href="https://www.facebook.com/techartsociety" class="org-social-link" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook Page">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Artists Club -->
+                    <div class="col-md-6 col-lg-4 organization-item" data-category="arts" data-aos="fade-up" data-aos-delay="275">
+                        <div class="org-card">
+                            <div class="org-card-inner text-center">
+                                <div class="org-icon-wrapper">
+                                    <i class="fas fa-palette"></i>
+                                </div>
+                                <h4 class="org-title">CICT Artists Club</h4>
+                                <p class="org-description">A vibrant community for students passionate about digital and traditional arts. Organizes workshops, art exhibits, and collaborative projects. Welcomes artists of all skill levels to express their creativity.</p>
+                                <div class="org-footer">
+                                    <span class="org-badge bg-success">Arts</span>
+                                    <a href="https://www.facebook.com/cictartistsclub" class="org-social-link" target="_blank" rel="noopener noreferrer" data-tooltip="Facebook Page">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <h5 class="footer-title">CICT Portal</h5>
+                        <p class="footer-text">College of Information and Communications Technology<br>Nueva Ecija University of Science and Technology</p>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <h5 class="footer-title">Quick Links</h5>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About CICT</a></li>
+                            <li><a href="lsg.html">Local Student Government</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <h5 class="footer-title">Connect With Us</h5>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/CICTLocalStudentGovernment" class="social-link" data-tooltip="Facebook" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start">
+                        <p class="mb-0">&copy; <span class="current-year">2026</span> CICT Student Portal. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <p class="mb-0">CICT Student Portal | Techno Day 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
